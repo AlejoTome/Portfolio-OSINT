@@ -22,7 +22,7 @@ Estructura del Repositorio
 Laboratorios de práctica de TryHackMe.
 Informes subidos sin separación por caso, con fines de aprendizaje.
 
-/investigacion-personal
+/casos
 Investigaciones reales documentadas de forma profesional.
 Cada caso contiene:
 - README.md con resumen y estado de denuncia
