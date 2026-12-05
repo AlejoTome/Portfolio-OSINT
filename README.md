@@ -19,10 +19,12 @@ Metodología
 Estructura del Repositorio
 
 /tryhackme
+
 Laboratorios de práctica de TryHackMe.
 Informes subidos sin separación por caso, con fines de aprendizaje.
 
 /casos
+
 Investigaciones reales documentadas de forma profesional.
 Cada caso contiene:
 - README.md con resumen y estado de denuncia
