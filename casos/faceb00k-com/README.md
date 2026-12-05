@@ -16,7 +16,7 @@ Análisis pasivo de infraestructura, atribución y estado operativo del dominio 
 * **Capa TLS / Certificate Transparency:** Logs de `crt.sh` muestran emisión continua de certificados *Let's Encrypt* (subdominios específicos en abril–mayo de 2021 y *wildcard* `*.faceb00k.com` hasta noviembre de 2026). El último certificado expiró el `2026-11-22` sin renovación (`acme: false`).
 
 ## Contenido del Directorio
-* `Reporte Técnico OSINT - faceb00k.com.pdf` — Informe técnico completo con metodología, análisis por vector y capturas de evidencia.
+* ​`informe-osint-faceb00k[.]com.pdf` — Informe técnico completo con metodología, análisis por vector y capturas de evidencia.
 * `IoC.txt` — Indicadores observables e infraestructura asociada listos para ingesta o correlación.
 
 ## Descargo de Responsabilidad
