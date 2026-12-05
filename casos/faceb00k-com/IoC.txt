@@ -1,0 +1,35 @@
+# Indicadores de Compromiso / Observables (IoCs)
+# Caso: faceb00k.com (Typosquatting / Domain Parking)
+# Analista: Alejo Geronimo Tomé
+# Fecha de recolección: 2026-12-05
+
+[Dominios y Subdominios Observados]
+faceb00k.com
+*.faceb00k.com
+www.faceb00k.com
+m.faceb00k.com
+es-es.faceb00k.com
+es-la.faceb00k.com
+de-de.faceb00k.com
+ro-ro.faceb00k.com
+fa-ir.faceb00k.com
+autodiscover.faceb00k.com
+
+[Infraestructura de Red y DNS]
+69.162.80.61
+ns1.hastydns.com
+ns2.hastydns.com
+
+[Registro WHOIS y Entidades Asociadas]
+Registrar: Media Elite Holdings Limited, S.A. (IANA ID: 1114)
+Registrar WHOIS / URL: whois.registermatrix.com / http://www.registermatrix.com
+Registrar Abuse: abuse@registermatrix.com | +50766190531
+Proxy / Titular: Fundacion Privacy Services LTD (domains@fundacionprivacy.com)
+Fecha de creación: 2005-09-13T08:58:43Z
+Fecha de expiración: 2027-09-13T08:58:43Z
+Estado EPP: clientTransferProhibited
+
+[Registros TXT y Certificados TLS]
+godaddyverification-Hod2uU1/w6eKBRHYUP6MKQ--
+dbg: src: ds, acme: false
+Último certificado Let's Encrypt (crt.sh): 2026-08-24 a 2026-11-22 (vencido)
