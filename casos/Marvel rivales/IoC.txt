@@ -1,0 +1,48 @@
+# Indicadores y Artefactos Observables (IOCs / IOAs)
+
+**Caso:** Verificación Outreach Marvel Rivals (NetEase / Youdao)  
+**Clasificación:** Benigno / Infraestructura Corporativa Verificada  
+**Fecha de análisis:** Diciembre de 2026
+
+---
+
+## 1. Direcciones de Correo e Identificadores de Remitente
+
+| Artefacto | Tipo | Contexto / Observación |
+| :--- | :--- | :--- |
+| `wb.linsy01[@]rd[.]netease[.]com` | Email (From) | Remitente principal de la propuesta comercial (prefijo operativo/contratista `wb.`) |
+| `YDInfluencers[@]rd[.]netease[.]com` | Email (Firma) | Buzón departamental de marketing de influencers en Youdao / NetEase |
+| `5p6X50Cd5rqQ` | String Base64 | Codificación UTF-8 en cabecera `From` correspondiente a `林思宇` (*Lín Sīyŭ*) |
+| `Samantha Lam` | Alias comercial | Nombre utilizado en la firma del mensaje (*Influencer Marketing Manager*) |
+| `wb.linsy01` | Username | Identificador operativo con huella pública mínima en barridos OSINT |
+
+---
+
+## 2. Dominios e Infraestructura de Correo (MTA / CDN)
+
+| Indicador | Tipo | Contexto / Observación |
+| :--- | :--- | :--- |
+| `rd[.]netease[.]com` | Dominio | Dominio corporativo verificado con cumplimiento `SPF`, `DKIM` y `DMARC` |
+| `mail-m10313119132.xmail.ntesmail[.]com` | Hostname MTA | Servidor de correo saliente de NetEase (`ESMTPS`) |
+| `ntesmail[.]com` | Dominio MTA | Infraestructura troncal de mensajería de NetEase |
+| `127[.]net` | Dominio CDN | Servidor utilizado para la carga de recursos visuales en la firma/plantilla |
+
+---
+
+## 3. Direcciones IP Observadas
+
+| Indicador | Tipo | Contexto / Observación |
+| :--- | :--- | :--- |
+| `103.131.191[.]32` | IPv4 | IP asociada al servidor saliente `mail-m10313119132.xmail.ntesmail[.]com` |
+| `115.236.116[.]73` | IPv4 | IP de origen / cliente registrada en cabecera (geolocalización: China; cliente: Webmail / `MailMasterPC`) |
+
+---
+
+## 4. Pistas Contextuales / Homonimias Descartadas como Prueba Concluyente
+
+*(Documentadas únicamente como referencia de investigación OSINT; sin vínculo confirmado con el remitente operativo)*
+
+| Artefacto | Fuente / Plataforma | Observación Analítica |
+| :--- | :--- | :--- |
+| `13151341198[@]163[.]com` | ORCID | Asociado a registro académico de `林思宇` (Universidad de Soochow) — posible homónimo |
+| `linsiyu` / `linsy01` | Gitee / Varios | Coincidencias genéricas de *pinyin* en plataformas de China — alta probabilidad de homonimia |
