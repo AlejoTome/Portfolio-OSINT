@@ -1,0 +1,66 @@
+# Indicadores y Artefactos Observables (IOCs / IOAs)
+
+**Caso:** `tecnicodeguardia[.]com`  
+**Atribución:** JustAnswer LLC  
+**Última verificación:** 2026-12-05
+
+---
+
+## 1. Dominios y Subdominios
+
+| Indicador | Tipo | Contexto / Observación |
+| :--- | :--- | :--- |
+| `tecnicodeguardia[.]com` | Dominio raíz | Registrado vía 101domain (2025-07-24) a nombre de JustAnswer LLC |
+| `www[.]tecnicodeguardia[.]com` | Subdominio | Embudo web principal tras Cloudflare |
+| `*.tecnicodeguardia[.]com` | Wildcard SSL | Certificado observado en Cert Spotter |
+| `*.justanswer[.]com` / `*.justanswer[.]es` | Dominios CSP | Referenciados en `Content-Security-Policy` |
+| `log[.]justanswer[.]com` | Endpoint CSP | Destino de `report-uri` (`/v1/csp-violation`) |
+
+---
+
+## 2. Direcciones IP y Servidores de Nombres (Infraestructura de Borde)
+
+| Indicador | Tipo | Contexto / Observación |
+| :--- | :--- | :--- |
+| `172.64.80[.]1` | IPv4 (A) | Resolución Anycast Cloudflare para `tecnicodeguardia[.]com` (no es IP de origen) |
+| `104.21.0[.]69` | IPv4 (A) | Resolución Anycast Cloudflare para `www[.]tecnicodeguardia[.]com` |
+| `172.67.224[.]14` | IPv4 (A) | Resolución Anycast Cloudflare para `www[.]tecnicodeguardia[.]com` |
+| `corey[.]ns[.]cloudflare[.]com` | NS | Servidor de nombres autoritativo |
+| `treasure[.]ns[.]cloudflare[.]com` | NS | Servidor de nombres autoritativo |
+
+---
+
+## 3. Rutas Web y Parámetros Observados
+
+| Ruta / URL | Contexto |
+| :--- | :--- |
+| `https://www[.]tecnicodeguardia[.]com/tg-hac?r=ppc\|gal` | Landing de captura con chatbot guiado (*Laura Chatbot* / *Brenard*) |
+| `https://www[.]tecnicodeguardia[.]com/membershiponly/` | Pantalla de checkout con oferta introductoria (AR$1.500) y suscripción (AR$31.000/mes) |
+| `https://www[.]tecnicodeguardia[.]com/help` | Centro de ayuda con atribución *"Powered by JustAnswer"* |
+| `https://www[.]tecnicodeguardia[.]com/help/contact-us` | Directorio telefónico regional y formulario de soporte |
+
+---
+
+## 4. Cabeceras HTTP y Cookies de Plataforma
+
+| Artefacto | Tipo | Valor / Patrón Observado |
+| :--- | :--- | :--- |
+| `x-rev2-worker` | Cabecera HTTP | `rule-engine-javatar-tecnicodeguardia-master.build-1621394.sha-95f423bd` |
+| `JAAnonymousGUID` | Cookie | Identificador GUID de sesión anónima (ecosistema JustAnswer) |
+| `JAAnonymousVisitKey` | Cookie | Clave de visita de plataforma JustAnswer |
+| `JAAnonymousVisit` | Cookie | Marca temporal de visita |
+| `PearlUserLoggingKeyUnencoded` | Cookie | Identificador de logging interno de usuario |
+
+---
+
+## 5. Canales de Contacto y Entidad Registrante
+
+* **Organización:** JustAnswer LLC (`440 N. Barranca Ave. #7508, Covina, CA 91723, US`)
+* **Teléfono Registrante (WHOIS):** `+1.4159299921`
+* **Abuse Contact Registrador:** `abuse@101domain[.]com`
+* **Teléfonos de Atención al Cliente declarados en `/help/contact-us`:**
+  * Argentina: `800 666 3381`
+  * España: `900 998 440`
+  * EE. UU. / Canadá (ES): `800 939 6216`
+  * Chile: `800 914 757`
+  * México: `800 681 6944`
