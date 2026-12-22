@@ -1,30 +1,59 @@
-Caso OSINT: Captación Fraudulenta bajo Falsas Ofertas de GNC (Análisis de Indicadores y Límites de Atribución)
-​Código de caso: OSINT-2026-001-GNC
-​Estado: Cerrado sin atribución individual / Abierto a requerimiento judicial
-​Alcance: Investigación pasiva, verificación de indicadores y análisis de homonimia sin interacción directa ni divulgación de datos personales identificatorios.
-​1. Resumen Ejecutivo
-​Se documentó una campaña de captación fraudulenta publicada de forma anónima en grupos abiertos de empleo en Facebook (con reportes en Gran Buenos Aires / Zona Sur y Córdoba Capital), utilizando avisos falsos de empleo como "playera de GNC" para derivar a las postulantes hacia WhatsApp y exigir material fotográfico o audiovisual de carácter explícito bajo presión de urgencia.
-​El relevamiento permitió consolidar el indicador telefónico principal (+54 9 11 4409-7029) y delimitar con rigor el alcance técnico de la investigación en fuentes abiertas: la existencia de tres registros homónimos en la Provincia de Buenos Aires, la ausencia de un nexo técnico verificable entre dichos registros y la línea móvil, y los resultados negativos o no concluyentes en plataformas secundarias impiden atribuir autoría individual en un informe público.
-​2. Modalidad Operativa
-​1. Captación inicial anónima: Publicación mediante participación anónima en grupos de empleo y clasificados en Facebook ofreciendo puestos de GNC con remuneración elevada y sin experiencia previa.
-​2. Derivación de canal: Migración inmediata del contacto hacia mensajería privada en WhatsApp (+54 9 11 4409-7029), operando con una imagen de perfil genérica (monumento del Obelisco, CABA) sin rasgos fisonómicos.
-​3. Guion de presión: Uso de respuestas cortantes, reclamo de disponibilidad inmediata, afirmaciones de titularidad directa ("soy el dueño") y marcadores discursivos recurrentes.
-​4. Exigencia de contenido explícito: Solicitud de fotografías o videos de cuerpo completo y material íntimo como condición previa para avanzar en la supuesta selección laboral.
-​3. Hallazgos Técnicos y Verificaciones
-​Telecomunicaciones: Línea móvil con prefijo 11 (Área Metropolitana de Buenos Aires, Argentina), asignada inicialmente a Movistar (Telefónica Móviles Argentina S.A.), sujeta a confirmación por portabilidad numérica.
-​Billetera virtual (Mercado Pago): La validación pasiva de destinatario devolvió una coincidencia enmascarada bajo el patrón Ari*** Max*** Paz, acompañada de una alerta de cuenta sin actividad reciente.
-​Instagram: Las comprobaciones manuales en el flujo de búsqueda y recuperación devolvieron "No se encuentra la cuenta" para las variantes probadas (1144097029, +541144097029, 541144097029, 5491144097029, +5491144097029). Se registra como negativo / no reproducible en la aplicación.
-​Telegram: La consulta por enlace directo (t.me/+541144097029) no arrojó resultados visibles ni usuario público asociado.
-​Exposición web abierta: Las búsquedas en directorios públicos de reportes y repositorios de números temporales no mostraron indexación previa del indicador.
-​Pivote a correo electrónico: No ejecutado por ausencia de una dirección de correo semilla o alias público vinculado al teléfono.
-​4. Análisis de Homonimia y Límites de Atribución
-​El contraste de registros públicos abiertos bajo el patrón nominal PAZ ARIEL MAXIMILIANO en la Provincia de Buenos Aires arrojó tres (3) perfiles homónimos (correspondientes a rangos etarios de 24, 25 y 50 años) con historiales crediticios heterogéneos en la Central de Deudores del Sistema Financiero (BCRA):
-​Valor del cruce financiero: La presencia o ausencia de créditos o deudas informadas en entidades financieras no equivale a la tenencia o inexistencia de una billetera virtual activa, ni permite descartar de forma absoluta la titularidad de una línea prepaga.
-​Variables de red no discriminantes: Ni la participación de mercado por zona ni la densidad estimada de antenas o celdas permiten inferir domicilio o autoría sin registros históricos de red (CDR/CGI) obtenidos mediante orden judicial.
-​Separación entre indicio y prueba: Ante la imposibilidad de descartar el reciclaje de la línea o comprobar un vínculo técnico directo, no se formula atribución individual.
-​5. Criterios Éticos y Sanitización
-​Protección de datos personales: Se omiten deliberadamente números de DNI, CUIL o CUIT, domicilios particulares, localidades específicas de los homónimos, detalles crediticios individuales y comunicaciones privadas de trabajo.
-​Intervención pasiva: No se realizaron accesos indebidos, fuerza bruta, ingeniería social activa ni contacto directo con el número investigado.
-​6. Derivación y Próximos Pasos (Ámbito Judicial)
-​1. Requerimiento a operadora móvil: Solicitud fiscal o judicial a Movistar (Telefónica Móviles Argentina S.A.) por titularidad histórica y actual, portabilidad, IMEI asociado y registros de conexión de +54 9 11 4409-7029.
-​2. Preservación en plataformas: Requerimiento a Meta Platforms, Inc. (WhatsApp y Facebook) para la preservación de metadatos de cuenta, direcciones IP de inicio de sesión y registros de las publicaciones anónimas denunciadas.
+# Investigación OSINT & Análisis de Atribución: Campaña de Reclutamiento Fraudulento (Ofertas de GNC)
+
+- **Objetivo:** Verificación técnica del indicador telefónico `+54 9 11 4409-7029` y análisis de vectores de captación asociados a ofertas laborales falsas (*"playera de GNC"*).
+- **Vector / Infraestructura:** Publicaciones anónimas en grupos de empleo de Facebook con derivación directa a mensajería instantánea (WhatsApp).
+- **Enfoque:** OSINT pasivo sobre telecomunicaciones, enumeración de plataformas sin interacción, análisis de huella en billeteras virtuales y evaluación de homonimias en registros públicos.
+- **Ventana de actividad observada:** Diciembre de 2026.
+- **Veredicto operativo:** **Campaña fraudulenta confirmada / Atribución individual abierta (Límite técnico de OSINT pasivo alcanzado; requiere oficio judicial).**
+
+---
+
+## 📋 Resumen Ejecutivo
+
+Se ejecutó una investigación pasiva de inteligencia de fuentes abiertas (OSINT) tras detectar una campaña recurrente de ofertas laborales falsas difundidas desde perfiles anónimos en grupos de empleo de Facebook (con reportes en GBA/Zona Sur y Córdoba Capital). El esquema utiliza la promesa de puestos como *"playera de GNC"* con remuneraciones elevadas para migrar a las postulantes hacia WhatsApp (`+54 9 11 4409-7029`) y exigir material fotográfico o audiovisual de carácter íntimo bajo presión de urgencia.
+
+El relevamiento permitió consolidar el indicador principal, caracterizar el *modus operandi* y delimitar el techo probatorio de las fuentes abiertas:
+
+- **Infraestructura de contacto:** Verificada. Línea móvil activa con prefijo `11` (AMBA, Argentina), asignada inicialmente a Movistar (sujeta a confirmación de titularidad y portabilidad mediante requerimiento judicial).
+- **Huella digital y pivotes:** Parcial / No concluyente. El cruce en billetera virtual arroja una identidad parcialmente enmascarada reportada como inactiva, mientras que la enumeración en redes sociales (Instagram y Telegram) devuelve resultados negativos o no vinculables.
+- **Atribución personal:** No concluyente. El contraste nominal en fuentes públicas arroja múltiples homónimos homógrafos en la Provincia de Buenos Aires, sin un nexo técnico verificable que permita imputar la línea a una persona física sin intervención judicial.
+
+---
+
+## 🎯 Metodología Aplicada
+
+- **Análisis de Telecomunicaciones y Numeración:** Normalización al formato estándar E.164 (`+5491144097029`), validación de prefijo geográfico (AMBA) y consulta de operadora de origen.
+- **Enumeración Pasiva en Plataformas:** Verificación de presencia y metadatos visibles en WhatsApp, consulta de enlaces directos en Telegram (`t.me`) y comprobación de existencia de cuenta en flujos de acceso de Instagram sobre múltiples variantes de formato.
+- **Pivote en Billeteras Virtuales:** Consulta pasiva de directorio/transferencia para identificar huellas nominales enmascaradas vinculadas al número móvil sin ejecutar operaciones ni contactos.
+- **Análisis de Homonimia y Límites Probatorios:** Contraste de registros públicos abiertos para evaluar coincidencias nominales, descartando inferencias basadas en variables no discriminatorias (cobertura de antenas, cuota de mercado o comportamiento crediticio indirecto).
+
+---
+
+## 🔍 Hallazgos Principales
+
+### 1. Vector de Captación y Modus Operandi (MO)
+- **Origen:** Publicaciones anónimas en grupos abiertos de empleo y compraventa en Facebook bajo el señuelo de *"playera de GNC"*.
+- **Migración:** Derivación inmediata fuera de la plataforma hacia WhatsApp (`+54 9 11 4409-7029`), utilizando una imagen de perfil genérica (Obelisco, Buenos Aires) sin rasgos fisonómicos identificables.
+- **Ingeniería social:** Empleo de un guion de falsa autoridad/urgencia para exigir fotografías o videos de cuerpo completo y contenido explícito como supuesto requisito de selección.
+
+### 2. Correlación Técnica y Huella Digital (OSINT)
+- **Línea móvil:** `+54 9 11 4409-7029` (Formato nacional: `011 15-4409-7029`), operadora observada: Movistar (AMBA).
+- **Billetera virtual (Mercado Pago):** La consulta pasiva sobre el número devuelve el patrón nominal enmascarado `Ari*** Max*** Paz`, con estado reportado de inactividad prolongada al momento del relevamiento.
+- **Redes sociales:** Las pruebas sobre distintas variantes del número en Instagram arrojaron respuesta negativa (`"No se encuentra la cuenta"`), y la consulta en Telegram no devolvió perfiles públicos asociados. No se dispuso de correo electrónico semilla para pivotes adicionales.
+
+### 3. Análisis de Homonimia y Techo de Atribución
+- **Multiplicidad nominal:** La búsqueda abierta bajo el nombre completo reconstruido (`PAZ ARIEL MAXIMILIANO`) en jurisdicción bonaerense evidencia al menos tres homónimos de distintos rangos etarios (24, 25 y 50 años).
+- **Criterio de rigor:** Dado que una línea prepaga o reciclada puede no coincidir con el titular histórico de una billetera inactiva, y que la densidad de antenas o el historial financiero no vinculan técnicamente un dispositivo con un abonado, se mantiene la atribución individual como **abierta** para evitar falsos positivos.
+
+---
+
+## 📂 Estructura de Archivos
+
+- `Informe OSINT — Campaña de Reclutamiento Fraudulento GNC.pdf` — Informe técnico completo con el desarrollo paso a paso de cada fase, pivotes ejecutados, matriz de verificación y límites probatorios.
+- `IOCs.md` — Listado técnico sanitizado de indicadores de compromiso, formatos de numeración y artefactos observados.
+
+---
+
+## ⚖️ Aviso Legal / Descargo de Responsabilidad
+
+Este análisis documenta una investigación pasiva de inteligencia de fuentes abiertas (OSINT) elaborada con fines de prevención, documentación técnica y portafolio profesional. Todos los datos personales identificatorios de terceros (DNI, CUIL/CUIT, domicilios y registros financieros individuales) han sido omitidos deliberadamente. Las coincidencias nominales no verificadas técnicamente se tratan como homonimias contextuales bajo estándares éticos de OSINT; la determinación de titularidad y autoría corresponde exclusivamente al Ministerio Público Fiscal y al Poder Judicial mediante los oficios pertinentes.
