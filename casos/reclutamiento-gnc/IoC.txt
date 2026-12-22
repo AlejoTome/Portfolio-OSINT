@@ -1,0 +1,36 @@
+# Indicadores de Compromiso (IoC) — Campaña de Reclutamiento Fraudulento (GNC)
+
+- **Código de caso:** `OSINT-2026-001-GNC`
+- **Fecha de consolidación:** 21 de diciembre de 2026
+- **Clasificación:** TLP:CLEAR (Sanitizado — Sin datos personales identificatorios)
+
+---
+
+## 📱 Indicadores Telefónicos
+
+| Tipo | Valor / Artefacto | Observaciones |
+| :--- | :--- | :--- |
+| **Teléfono (E.164)** | `+5491144097029` | Identificador principal de contacto |
+| **Teléfono (Visualización)** | `+54 9 11 4409-7029` | Formato utilizado en mensajería |
+| **Prefijo / Área** | `11` (AMBA, Argentina) | Área Metropolitana de Buenos Aires |
+| **Operadora observada** | `Movistar` | Sujeto a verificación de portabilidad por oficio |
+
+---
+
+## 🌐 Artefactos en Plataformas y Servicios
+
+| Plataforma / Servicio | Artefacto / Consulta | Resultado Observado |
+| :--- | :--- | :--- |
+| **Facebook** | Publicaciones anónimas en grupos de empleo | Señuelo laboral: *"playera de GNC"* (GBA/Zona Sur y Córdoba Capital) |
+| **WhatsApp** | Cuenta vinculada a `+54 9 11 4409-7029` | Activa; foto de perfil genérica (Obelisco, sin rostro) |
+| **Mercado Pago** | Consulta pasiva por número móvil | Patrón enmascarado: `Ari*** Max*** Paz` (estado reportado: inactivo) |
+| **Instagram** | Variantes probadas (`1144097029`, `+541144097029`, `5491144097029`, `+5491144097029`) | Negativo / No concluyente (`"No se encuentra la cuenta"`) |
+| **Telegram** | `t.me/+541144097029` | Sin resultados públicos visibles |
+| **Correo electrónico** | Pivote por semilla | No disponible / Sin correo asociado |
+
+---
+
+## 🔒 Estado de Atribución
+
+- **Atribución individual:** `ABIERTA / NO CONCLUYENTE`
+- **Acción recomendada:** Requerimiento judicial a operadora móvil (titularidad, portabilidad, IMEI) y preservación de metadatos ante Meta.
