@@ -1,0 +1,37 @@
+# ==============================================================================
+# INDICADORES DE COMPROMISO (IoCs) — VERSIÓN SANITIZADA / ANÓNIMA
+# Caso de estudio: INF-OSINT-XXXX-XXX (Fase I: OSINT Pasivo)
+# Estado: Sanitizado para portafolio público (sin datos personales ni reales)
+# ==============================================================================
+
+[EMAIL]
+remitente@dominio-ejemplo[.]cl          # Dirección reportada (redactada) | Confianza: Ejemplo sanitizado
+
+[DOMAIN]
+dominio-phishing[.]cl                    # Antigüedad: ~16 días | Sin MX/TXT/DMARC/A/SSL | Confianza: Ejemplo sanitizado
+
+[NAMESERVERS]
+ns1.cloudflare.example                  # NS autoritativo delegado (ejemplo) | Confianza: Ejemplo sanitizado
+ns2.cloudflare.example                  # NS autoritativo delegado (ejemplo) | Confianza: Ejemplo sanitizado
+
+[REGISTRAR]
+[REGISTRADOR_REDACTED]                  # Agente registrador acreditado (redactado) | Confianza: Redactado
+
+[WHOIS_REGISTRANT]
+[TITULAR_REGISTRAL_REDACTED]            # Persona natural sin razón social (dato protegido) | No implica autoría
+
+[DISPLAY_NAME]
+[NOMBRE_FANTASIA_REDACTED]              # Nombre de visualización declarado en el reporte
+
+[EVIDENCE_HASHES]
+EV-01_alerta.jpeg     = [SHA256_REDACTED]
+EV-02_whois.jpeg      = [SHA256_REDACTED]
+EV-03_dns_dig.jpeg    = [SHA256_REDACTED]
+EV-04_email_osint.jpeg= [SHA256_REDACTED]
+EV-05_crt_sh.jpeg     = [SHA256_REDACTED]
+
+[PENDIENTES_FASE_II]
+IP_ORIGEN_SMTP=NO_RECIBIDO              # Requiere archivo .eml original del receptor
+RETURN_PATH=NO_RECIBIDO                 # Requiere cabeceras SMTP completas
+MESSAGE_ID=NO_RECIBIDO                  # Identificador único del mensaje
+URLS_ADJUNTOS=NO_RECIBIDO               # Enlaces o adjuntos del cuerpo del correo
